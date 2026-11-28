@@ -70,6 +70,11 @@
 "title.medium" = "anime"
 
 [["titles"]]
+"title.id" = "aria"
+"title.name" = "Aria"
+"title.medium" = "anime"
+
+[["titles"]]
 "title.id" = "banner-of-the-stars-anime"
 "title.name" = "Banner of the Stars"
 "title.medium" = "anime"
@@ -130,6 +135,11 @@
 "title.medium" = "anime"
 
 [["titles"]]
+"title.id" = "erin"
+"title.name" = "Erin"
+"title.medium" = "anime"
+
+[["titles"]]
 "title.id" = "eureka-seven"
 "title.name" = "Eureka Seven"
 "title.medium" = "anime"
@@ -153,6 +163,11 @@
 "title.id" = "girls-last-tour"
 "title.name" = "Girls' Last Tour"
 "title.medium" = "manga"
+
+[["titles"]]
+"title.id" = "great-teacher-onizuka"
+"title.name" = "Great Teacher Onizuka"
+"title.medium" = "anime"
 
 [["titles"]]
 "title.id" = "gurren-lagann"
@@ -315,6 +330,11 @@
 "title.medium" = "anime"
 
 [["titles"]]
+"title.id" = "only-yesterday"
+"title.name" = "Only Yesterday"
+"title.medium" = "anime"
+
+[["titles"]]
 "title.id" = "outlaw-star"
 "title.name" = "Outlaw Star"
 "title.medium" = "anime"
@@ -333,6 +353,11 @@
 "title.id" = "raise-the-red-lantern"
 "title.name" = "Raise the Red Lantern"
 "title.medium" = "film"
+
+[["titles"]]
+"title.id" = "roujin-z"
+"title.name" = "Roujin Z"
+"title.medium" = "anime"
 
 [["titles"]]
 "title.id" = "samurai-champloo"
@@ -430,23 +455,8 @@
 "title.medium" = "manga"
 
 [["titles"]]
-"title.id" = "yugo-the-negotiator"
-"title.name" = "Yugo The Negotiator"
-"title.medium" = "anime"
-
-[["titles"]]
-"title.id" = "aria"
-"title.name" = "Aria"
-"title.medium" = "anime"
-
-[["titles"]]
-"title.id" = "erin"
-"title.name" = "Erin"
-"title.medium" = "anime"
-
-[["titles"]]
-"title.id" = "great-teacher-onizuka"
-"title.name" = "Great Teacher Onizuka"
+"title.id" = "yatagarasu-the-raven-does-not-choose-its-master"
+"title.name" = "Yatagarasu: The Raven Does Not Choose Its Master"
 "title.medium" = "anime"
 
 [["title.links"]]
@@ -463,6 +473,11 @@
 "title.link.title" = "akira"
 "title.link.resource" = "anidb-anime"
 "title.link.resource.anidb-anime.id" = 28
+
+[["title.links"]]
+"title.link.title" = "aria"
+"title.link.resource" = "anidb-anime"
+"title.link.resource.anidb-anime.id" = 2659
 
 [["title.links"]]
 "title.link.title" = "banner-of-the-stars-anime"
@@ -525,6 +540,11 @@
 "title.link.resource.anidb-anime.id" = 3302
 
 [["title.links"]]
+"title.link.title" = "erin"
+"title.link.resource" = "anidb-anime"
+"title.link.resource.anidb-anime.id" = 6187
+
+[["title.links"]]
 "title.link.title" = "eureka-seven"
 "title.link.resource" = "anidb-anime"
 "title.link.resource.anidb-anime.id" = 2826
@@ -548,6 +568,11 @@
 "title.link.title" = "girls-last-tour"
 "title.link.resource" = "mangaupdates-series"
 "title.link.resource.mangaupdates-series.id" = "txtyi0t"
+
+[["title.links"]]
+"title.link.title" = "great-teacher-onizuka"
+"title.link.resource" = "anidb-anime"
+"title.link.resource.anidb-anime.id" = 191
 
 [["title.links"]]
 "title.link.title" = "gurren-lagann"
@@ -710,6 +735,11 @@
 "title.link.resource.anidb-anime.id" = 114
 
 [["title.links"]]
+"title.link.title" = "only-yesterday"
+"title.link.resource" = "anidb-anime"
+"title.link.resource.anidb-anime.id" = 333
+
+[["title.links"]]
 "title.link.title" = "outlaw-star"
 "title.link.resource" = "anidb-anime"
 "title.link.resource.anidb-anime.id" = 171
@@ -728,6 +758,11 @@
 "title.link.title" = "raise-the-red-lantern"
 "title.link.resource" = "mydramalist"
 "title.link.resource.mydramalist.id" = 3647
+
+[["title.links"]]
+"title.link.title" = "roujin-z"
+"title.link.resource" = "anidb-anime"
+"title.link.resource.anidb-anime.id" = 812
 
 [["title.links"]]
 "title.link.title" = "samurai-champloo"
@@ -825,24 +860,9 @@
 "title.link.resource.mangaupdates-series.id" = "3bwjr4i"
 
 [["title.links"]]
-"title.link.title" = "yugo-the-negotiator"
+"title.link.title" = "yatagarasu-the-raven-does-not-choose-its-master"
 "title.link.resource" = "anidb-anime"
-"title.link.resource.anidb-anime.id" = 1429
-
-[["title.links"]]
-"title.link.title" = "aria"
-"title.link.resource" = "anidb-anime"
-"title.link.resource.anidb-anime.id" = 2659
-
-[["title.links"]]
-"title.link.title" = "erin"
-"title.link.resource" = "anidb-anime"
-"title.link.resource.anidb-anime.id" = 6187
-
-[["title.links"]]
-"title.link.title" = "great-teacher-onizuka"
-"title.link.resource" = "anidb-anime"
-"title.link.resource.anidb-anime.id" = 191
+"title.link.resource.anidb-anime.id" = 18253
 
 [["logs"]]
 "log.title" = "spice-and-wolf"
@@ -1125,10 +1145,6 @@
 "log.rating" = 8
 
 [["logs"]]
-"log.title" = "yugo-the-negotiator"
-"log.rating" = 7
-
-[["logs"]]
 "log.title" = "journal-with-witch"
 "log.rating" = 8
 
@@ -1158,6 +1174,18 @@
 
 [["logs"]]
 "log.title" = "great-teacher-onizuka"
+"log.rating" = 8
+
+[["logs"]]
+"log.title" = "roujin-z"
+"log.rating" = 7
+
+[["logs"]]
+"log.title" = "only-yesterday"
+"log.rating" = 8
+
+[["logs"]]
+"log.title" = "yatagarasu-the-raven-does-not-choose-its-master"
 "log.rating" = 8
 
 [["articles"]]

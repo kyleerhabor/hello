@@ -1,9 +1,9 @@
 <script>
   import { resolve } from "$app/paths";
-  import { page } from "$app/stores";
-  import { PUBLIC_NAME } from "$env/static/public";
-  import { m } from "$lib/paraglide/messages";
-  import * as server from "$lib/server";
+  import { page } from "$app/state";
+  import { PUBLIC_NAME } from "$app/env/public";
+  import { m } from "#lib/paraglide/messages.js";
+  import * as server from "#lib/core.js";
 
   const { data } = $props();
   let toc = $state(null);
@@ -40,7 +40,7 @@
           }
 
           activeHeading = null;
-        })
+        });
       },
       {
         rootMargin: `-${headerHeight}px 0px 0px 0px`,
@@ -60,8 +60,13 @@
   <!-- og:image is required, but I don't care. -->
   <meta property="og:title" content={data[server.KEY_DATA_ARTICLE_TITLE]} />
   <meta property="og:type" content="article" />
-  <meta property="og:url" content={$page.url.href} />
-  <meta property="og:description" content={data[server.KEY_DATA_ARTICLE_DESCRIPTION]} />
+  <meta property="og:url" content={page.url.href} />
+
+  <meta
+    property="og:description"
+    content={data[server.KEY_DATA_ARTICLE_DESCRIPTION]}
+  />
+
   <meta property="og:site_name" content={PUBLIC_NAME} />
   <meta property="og:article:published_time" content={data[server.KEY_DATA_ARTICLE_DATE]} />
 </svelte:head>
@@ -95,10 +100,10 @@
             {data[server.KEY_DATA_ARTICLE_TITLE]}
           </h1>
           <span class="meta">
-            {const oldestVersion = $derived(data[server.KEY_DATA_ARTICLE_VERSIONS][0])}
+            {const oldestVersion = $derived(data[server.KEY_DATA_ARTICLE_VERSIONS][0]);}
             {const isOldest = $derived(
-              data[server.KEY_DATA_ARTICLE_VERSION] === oldestVersion[server.KEY_DATA_ARTICLE_VERSION_NUMBER]
-            )}
+              data[server.KEY_DATA_ARTICLE_VERSION] === oldestVersion[server.KEY_DATA_ARTICLE_VERSION_NUMBER],
+            );}
             Published
             <time datetime={oldestVersion[server.KEY_DATA_ARTICLE_VERSION_DATE]}>
               {m.article_date({ date: oldestVersion[server.KEY_DATA_ARTICLE_VERSION_DATE] })}
@@ -144,7 +149,9 @@
       <ol class="version-list">
         {#each data[server.KEY_DATA_ARTICLE_VERSIONS] as version (version[server.KEY_DATA_ARTICLE_VERSION_NUMBER])}
           <li class="version-item">
-            <a href={resolve(`/articles/${data[server.KEY_DATA_ARTICLE_ID]}/v/${version[server.KEY_DATA_ARTICLE_VERSION_NUMBER]}`)}>
+            <a
+              href={resolve(`articles/${data[server.KEY_DATA_ARTICLE_ID]}/v/${version[server.KEY_DATA_ARTICLE_VERSION_NUMBER]}`)}
+            >
               {m.article_date({ date: version[server.KEY_DATA_ARTICLE_VERSION_DATE] })}
             </a>
           </li>

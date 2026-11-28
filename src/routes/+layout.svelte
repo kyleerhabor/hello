@@ -6,14 +6,16 @@
 	  PUBLIC_NAME,
 	  PUBLIC_SOCIAL_EMAIL_ADDRESS,
 	  PUBLIC_SOCIAL_GITHUB_URL,
-	} from "$env/static/public";
-	import { m } from "$lib/paraglide/messages";
-	import { locales, localizeHref } from "$lib/paraglide/runtime";
+	} from "$app/env/public";
+	import { m } from "#lib/paraglide/messages.js";
+	import { locales, localizeHref } from "#lib/paraglide/runtime.js";
 	import "../style/main.css";
 
 	let { children } = $props();
 	let isHeaderHidden = $state(false);
 	onNavigate((navigation) => {
+	  if (navigation.shallow && navigation.type === "goto") return;
+
 	  if (!document.startViewTransition) {
 	    return;
 	  }
@@ -59,27 +61,23 @@
 		<nav>
 			<ul class="navigation">
 				<li>
-          <a href={resolve("/articles")}>
-            {m.nav_link_articles()}
-          </a>
-        </li>
+					<a href={resolve("articles")}>{m.nav_link_articles()}</a>
+				</li>
 				<li>
-          <a href={resolve("/series")}>
-            {m.nav_link_series()}
-          </a>
-        </li>
+					<a href={resolve("series")}>{m.nav_link_series()}</a>
+				</li>
+
+				<li>|</li>
+
 				<li>
-          |
-        </li>
+					<a href="mailto:{PUBLIC_SOCIAL_EMAIL_ADDRESS}">{m.nav_link_email()}</a>
+				</li>
 				<li>
-          <a href="mailto:{PUBLIC_SOCIAL_EMAIL_ADDRESS}">
-            {m.nav_link_email()}
-          </a>
-        </li>
-				<li>
-					<a href={PUBLIC_SOCIAL_GITHUB_URL} rel="external" target="_blank">
-            {m.nav_link_github()}
-          </a>
+					<a
+						href={PUBLIC_SOCIAL_GITHUB_URL}
+						rel="external"
+						target="_blank"
+					>{m.nav_link_github()}</a>
 				</li>
 			</ul>
 		</nav>

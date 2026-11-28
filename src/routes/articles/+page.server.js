@@ -1,5 +1,5 @@
-import * as client from "$lib/server";
-import * as server from "$lib/server/index";
+import * as client from "#lib/core.js";
+import * as server from "#lib/server/index.js";
 
 export function load() {
   const data = server.parseData();

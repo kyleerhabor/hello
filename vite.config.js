@@ -1,3 +1,4 @@
+import adapter from "@sveltejs/adapter-static";
 import { paraglideVitePlugin } from "@inlang/paraglide-js";
 import { sveltekit } from "@sveltejs/kit/vite";
 import { defineConfig, loadEnv } from "vite";
@@ -7,7 +8,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
   const config = {
     plugins: [
-      sveltekit(),
+      sveltekit({ adapter: adapter() }),
       paraglideVitePlugin({
         project: "./project.inlang",
         outdir: "./src/lib/paraglide",

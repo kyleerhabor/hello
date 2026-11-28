@@ -1,6 +1,6 @@
-import { render } from "$lib/server/markdown";
-import home from "$lib/server/resources/writings/home.md?raw";
-import * as client from "$lib/server";
+import { render } from "#lib/server/markdown.js";
+import home from "#lib/server/resources/writings/home.md?raw";
+import * as client from "#lib/core.js";
 
 /** @type {import('./$types').PageServerLoad} */
 export async function load() {

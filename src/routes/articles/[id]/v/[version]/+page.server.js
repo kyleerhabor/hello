@@ -1,4 +1,4 @@
-import * as server from "$lib/server/index";
+import * as server from "#lib/server/index.js";
 
 /** @type {import("./$types").PageServerLoad} */
 export async function load({ params, url }) {

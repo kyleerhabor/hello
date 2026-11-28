@@ -1,5 +1,5 @@
-import caddyfileGrammar from "$lib/server/resources/syntaxes/caddyfile.tmLanguage.json";
-import bwTheme from "$lib/server/resources/themes/bw.json";
+import caddyfileGrammar from "#lib/server/resources/syntaxes/caddyfile.tmLanguage.json";
+import bwTheme from "#lib/server/resources/themes/bw.json";
 import rehypeShikiFromHighlighter from "@shikijs/rehype/core";
 import { toHtml } from "hast-util-to-html";
 import rehypeExternalLinks from "rehype-external-links";

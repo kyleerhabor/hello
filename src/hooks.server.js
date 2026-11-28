@@ -1,7 +1,7 @@
-import { getTextDirection } from "$lib/paraglide/runtime";
-import { paraglideMiddleware } from "$lib/paraglide/server";
+import { getTextDirection } from "#lib/paraglide/runtime.js";
+import { paraglideMiddleware } from "#lib/paraglide/server.js";
 
-/** @type {import('@sveltejs/kit').Handle} */
+/** @type {import('@sveltejs/kit/hooks').Handle} */
 const handleParaglide = ({ event, resolve }) => paraglideMiddleware(event.request, ({ request, locale }) => {
   event.request = request;
 
@@ -15,4 +15,4 @@ const handleParaglide = ({ event, resolve }) => paraglideMiddleware(event.reques
   );
 });
 
-export /** @type {import('@sveltejs/kit').Handle} */ const handle = handleParaglide;
+export /** @type {import('@sveltejs/kit/hooks').Handle} */ const handle = handleParaglide;

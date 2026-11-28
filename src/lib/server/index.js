@@ -1,6 +1,6 @@
-import * as client from "$lib/server";
-import { render } from "$lib/server/markdown";
-import data from "$lib/server/resources/data.toml?raw";
+import * as client from "#lib/core.js";
+import { render } from "#lib/server/markdown.js";
+import data from "#lib/server/resources/data.toml?raw";
 import * as R from "ramda";
 import toml from "smol-toml";
 

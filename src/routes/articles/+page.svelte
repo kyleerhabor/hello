@@ -1,13 +1,13 @@
 <script>
   import { resolve } from "$app/paths";
-  import { PUBLIC_NAME } from "$env/static/public";
-  import { m } from "$lib/paraglide/messages";
+  import { PUBLIC_NAME } from "$app/env/public";
+  import { m } from "#lib/paraglide/messages.js";
   import {
     KEY_DATA_ARTICLES,
     KEY_DATA_ARTICLE_DATE,
     KEY_DATA_ARTICLE_ID,
     KEY_DATA_ARTICLE_TITLE,
-  } from "$lib/server";
+  } from "#lib/core.js";
 
   const { data } = $props();
 </script>
@@ -26,11 +26,10 @@
   </div>
   <ol class="list">
     {#each data[KEY_DATA_ARTICLES] as article (article[KEY_DATA_ARTICLE_ID])}
-      {const id = article[KEY_DATA_ARTICLE_ID]}
+      {const id = article[KEY_DATA_ARTICLE_ID];}
       <li class="item">
-        <a class="title" href={resolve(`/articles/${id}`)}>
-          {article[KEY_DATA_ARTICLE_TITLE]}
-        </a>
+        <a class="title" href={resolve(`articles/${id}`)}>{article[KEY_DATA_ARTICLE_TITLE]}</a>
+
         <span class="date">
           {m.article_date({ date: article[KEY_DATA_ARTICLE_DATE] })}
         </span>

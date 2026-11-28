@@ -1,8 +1,8 @@
 <script>
-  import { PUBLIC_NAME } from "$env/static/public";
-  import { m } from "$lib/paraglide/messages";
-  import { getLocale } from "$lib/paraglide/runtime";
-  import * as server from "$lib/server";
+  import { PUBLIC_NAME } from "$app/env/public";
+  import { m } from "#lib/paraglide/messages.js";
+  import { getLocale } from "#lib/paraglide/runtime.js";
+  import * as server from "#lib/core.js";
   import StarRating from "../StarRating.svelte";
 
   const { data } = $props();
@@ -140,8 +140,8 @@
       </thead>
       <tbody>
         {#each logs as log (log[server.KEY_DATA_LOG_ID])}
-          {const title = $derived(data[server.KEY_DATA_TITLES][log[server.KEY_DATA_LOG_TITLE]])}
-          {const mediumDisplay = $derived({ value: title[server.KEY_DATA_TITLE_MEDIUM] })}
+          {const title = $derived(data[server.KEY_DATA_TITLES][log[server.KEY_DATA_LOG_TITLE]]);}
+          {const mediumDisplay = $derived({ value: title[server.KEY_DATA_TITLE_MEDIUM] });}
           <tr class="row">
             <!-- TODO: Note accessibility improvements from using th over td.  -->
             <th class="cell title" scope="row">
@@ -162,13 +162,15 @@
                     mangaupdatesSeriesID: link[server.KEY_DATA_TITLE_LINK_RESOURCE_MANGAUPDATES_SERIES_ID],
                     novelupdatesSeriesSlug: link[server.KEY_DATA_TITLE_LINK_RESOURCE_NOVELUPDATES_SERIES_SLUG],
                     mydramalistID: link[server.KEY_DATA_TITLE_LINK_RESOURCE_MYDRAMALIST_ID],
-                  },
-                // eslint-disable-next-line @stylistic/semi
-                )}
+                  });}
+
                 <div>
-                  <a href={displayLinkURL(linkDisplay)} rel="external" target="_blank">
-                    {displayLinkName(linkDisplay)}
-                  </a>
+                  <a
+                    href={
+                    displayLinkURL(linkDisplay)}
+                    rel="external"
+                    target="_blank"
+                  >{displayLinkName(linkDisplay)}</a>
                 </div>
               {/each}
             </td>
